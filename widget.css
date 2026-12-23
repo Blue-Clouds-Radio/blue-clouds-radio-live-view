@@ -1,0 +1,24 @@
+*{box-sizing:border-box}
+:root{color-scheme:dark;font-family:system-ui,sans-serif;color:#f2f8ff;background:#070f1d}
+body{margin:0;min-height:100svh;display:grid;place-items:center;background:radial-gradient(ellipse at 50% 35%,#143151,transparent 70%)}
+main{width:min(730px,94vw);background:linear-gradient(115deg,#112942,#0a192c 80%);border:1px solid #305070;border-radius:24px;box-shadow:0 30px 80px #0005;overflow:hidden}
+header{display:flex;align-items:center;gap:12px;padding:20px 28px;border-bottom:1px solid #aecfff22;font-weight:680;letter-spacing:-.4px}
+svg{width:34px;fill:none;stroke:#87e5fb;stroke-width:2.5;stroke-linecap:round}
+small,#signal,.times{font:600 11px ui-monospace,Consolas,monospace;letter-spacing:1.6px}
+small{margin-left:auto;color:#9bb6d4}
+section{display:grid;grid-template-columns:33% minmax(0,1fr);gap:5%;padding:30px;align-items:center}
+.cover{background:center/cover url(/sky.svg);aspect-ratio:1;border-radius:14px;border:1px solid #ffffff20}
+#signal{color:#92e4f9;text-transform:uppercase;display:flex;align-items:center;gap:9px}
+#signal:before{content:"";height:7px;width:7px;border-radius:50%;background:currentColor;box-shadow:0 0 13px currentColor}
+h1,p{overflow-wrap:anywhere}
+h1{font-size:clamp(22px,4vw,34px);letter-spacing:-.045em;line-height:1.1;margin:14px 0 7px}
+p{color:#b0c7df;margin:0;font-size:16px}
+progress{display:block;width:100%;height:5px;appearance:none;border:none;background:#30465f;border-radius:5px;overflow:hidden;margin:24px 0 9px}
+progress::-webkit-progress-bar{background:#30465f}
+progress::-webkit-progress-value{background:#ffba87}
+progress::-moz-progress-bar{background:#ffba87}
+.times{display:flex;justify-content:space-between;color:#bbd1e9;letter-spacing:.6px}
+#station{min-width:0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+header svg,small{flex:none}
+@media(max-width:540px){header{padding:14px;font-size:14px;gap:7px}small{font-size:9px}section{padding:18px;gap:16px;grid-template-columns:1fr}.cover{aspect-ratio:2.25;background-position:center 45%}p{font-size:14px}h1{margin:9px 0 5px}progress{margin-top:14px}}
+@media(max-height:300px){main{border:0;width:100%}header{padding:8px 15px}section{grid-template-columns:22% minmax(0,1fr);gap:4%;padding:12px}.cover{aspect-ratio:1}h1{font-size:20px;margin:6px 0}progress{margin-top:10px}}

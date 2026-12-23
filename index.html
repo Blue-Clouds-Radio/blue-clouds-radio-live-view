@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Live View · Now Playing</title>
+<link rel="stylesheet" href="/widget.css"><script defer src="/widget.js"></script></head>
+<body><main>
+<header><svg viewBox="0 0 44 28" aria-hidden="true"><path d="M12 25H9a7 7 0 0 1 0-14A11 11 0 0 1 30 9a8 8 0 1 1 4 16h-3M16 18v6m5-12v15m5-11v8"/></svg><span id="station">Now Playing</span> <small id="mode">LIVE VIEW</small></header>
+<section>
+<div class="cover" aria-hidden="true"></div>
+<div class="info"><div id="signal" role="status">Connecting</div>
+<h1 id="title">Live View</h1><p id="artist"></p>
+<div id="timeline" hidden><progress aria-label="Playback position" id="bar" max="1" value="0"></progress><div class="times"><span id="elapsed"></span><span id="duration"></span></div></div>
+</section></main></body></html>

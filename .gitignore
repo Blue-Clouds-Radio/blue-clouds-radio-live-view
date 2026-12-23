@@ -1,0 +1,13 @@
+*
+!.gitignore
+!.gitattributes
+!README.md
+!LICENSE
+!liveview.py
+!test_liveview.py
+!Start Live View.cmd
+!sky.svg
+!preview.png
+!index.html
+!widget.css
+!widget.js
